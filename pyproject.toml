@@ -1,0 +1,5 @@
+[project]
+name = "dungeon_crawler"
+version = "0.1.0"
+description = "A simple text-based dungeon crawler game."
+dependencies = []
